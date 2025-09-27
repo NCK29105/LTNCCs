@@ -1,0 +1,14 @@
+D:\University code\LTNCC#\BTB1\B1\bin\Debug\net8.0\BT1.exe
+D:\University code\LTNCC#\BTB1\B1\bin\Debug\net8.0\BT1.deps.json
+D:\University code\LTNCC#\BTB1\B1\bin\Debug\net8.0\BT1.runtimeconfig.json
+D:\University code\LTNCC#\BTB1\B1\bin\Debug\net8.0\BT1.dll
+D:\University code\LTNCC#\BTB1\B1\bin\Debug\net8.0\BT1.pdb
+D:\University code\LTNCC#\BTB1\B1\obj\Debug\net8.0\BT1.GeneratedMSBuildEditorConfig.editorconfig
+D:\University code\LTNCC#\BTB1\B1\obj\Debug\net8.0\BT1.AssemblyInfoInputs.cache
+D:\University code\LTNCC#\BTB1\B1\obj\Debug\net8.0\BT1.AssemblyInfo.cs
+D:\University code\LTNCC#\BTB1\B1\obj\Debug\net8.0\BT1.csproj.CoreCompileInputs.cache
+D:\University code\LTNCC#\BTB1\B1\obj\Debug\net8.0\BT1.dll
+D:\University code\LTNCC#\BTB1\B1\obj\Debug\net8.0\refint\BT1.dll
+D:\University code\LTNCC#\BTB1\B1\obj\Debug\net8.0\BT1.pdb
+D:\University code\LTNCC#\BTB1\B1\obj\Debug\net8.0\BT1.genruntimeconfig.cache
+D:\University code\LTNCC#\BTB1\B1\obj\Debug\net8.0\ref\BT1.dll

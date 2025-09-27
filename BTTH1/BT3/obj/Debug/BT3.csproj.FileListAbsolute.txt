@@ -1,0 +1,10 @@
+D:\University code\LTNCC#\BTTH1\BT3\bin\Debug\BT3.exe.config
+D:\University code\LTNCC#\BTTH1\BT3\bin\Debug\BT3.exe
+D:\University code\LTNCC#\BTTH1\BT3\bin\Debug\BT3.pdb
+D:\University code\LTNCC#\BTTH1\BT3\obj\Debug\BT3.csproj.AssemblyReference.cache
+D:\University code\LTNCC#\BTTH1\BT3\obj\Debug\BT3.Form1.resources
+D:\University code\LTNCC#\BTTH1\BT3\obj\Debug\BT3.Properties.Resources.resources
+D:\University code\LTNCC#\BTTH1\BT3\obj\Debug\BT3.csproj.GenerateResource.cache
+D:\University code\LTNCC#\BTTH1\BT3\obj\Debug\BT3.csproj.CoreCompileInputs.cache
+D:\University code\LTNCC#\BTTH1\BT3\obj\Debug\BT3.exe
+D:\University code\LTNCC#\BTTH1\BT3\obj\Debug\BT3.pdb
